@@ -1,0 +1,48 @@
+### YamlMime:TableOfContent
+items:
+- uid: PhaseK4docfx.Sample
+  name: PhaseK4docfx.Sample
+  type: Namespace
+  items:
+  - uid: PhaseK4docfx.Sample.Calculator
+    name: Calculator
+    type: Class
+  - uid: PhaseK4docfx.Sample.OperationCallback
+    name: OperationCallback
+    type: Delegate
+  - uid: PhaseK4docfx.Sample.RoundingMode
+    name: RoundingMode
+    type: Enum
+  - uid: PhaseK4docfx.Sample.StringFormatter
+    name: StringFormatter
+    type: Class
+- uid: PhaseK4docfx.Sample.Geometry
+  name: PhaseK4docfx.Sample.Geometry
+  type: Namespace
+  items:
+  - uid: PhaseK4docfx.Sample.Geometry.Axis
+    name: Axis
+    type: Enum
+  - uid: PhaseK4docfx.Sample.Geometry.IShape
+    name: IShape
+    type: Interface
+  - uid: PhaseK4docfx.Sample.Geometry.Point2D
+    name: Point2D
+    type: Struct
+  - uid: PhaseK4docfx.Sample.Geometry.Rectangle
+    name: Rectangle
+    type: Class
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  name: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  type: Namespace
+  items:
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+    name: GridCell
+    type: Struct
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+    name: IMosaicTile
+    type: Interface
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester
+    name: LayoutStressTester
+    type: Class
+memberLayout: SamePage

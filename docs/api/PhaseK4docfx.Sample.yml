@@ -1,0 +1,67 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample
+  commentId: N:PhaseK4docfx.Sample
+  id: PhaseK4docfx.Sample
+  children:
+  - PhaseK4docfx.Sample.Calculator
+  - PhaseK4docfx.Sample.OperationCallback
+  - PhaseK4docfx.Sample.RoundingMode
+  - PhaseK4docfx.Sample.StringFormatter
+  langs:
+  - csharp
+  - vb
+  name: PhaseK4docfx.Sample
+  nameWithType: PhaseK4docfx.Sample
+  fullName: PhaseK4docfx.Sample
+  type: Namespace
+  assemblies:
+  - PhaseK4docfx.Sample
+references:
+- uid: PhaseK4docfx.Sample.OperationCallback
+  commentId: T:PhaseK4docfx.Sample.OperationCallback
+  href: PhaseK4docfx.Sample.OperationCallback.html
+  name: OperationCallback
+  nameWithType: OperationCallback
+  fullName: PhaseK4docfx.Sample.OperationCallback
+- uid: PhaseK4docfx.Sample.RoundingMode
+  commentId: T:PhaseK4docfx.Sample.RoundingMode
+  parent: PhaseK4docfx.Sample
+  href: PhaseK4docfx.Sample.RoundingMode.html
+  name: RoundingMode
+  nameWithType: RoundingMode
+  fullName: PhaseK4docfx.Sample.RoundingMode
+- uid: PhaseK4docfx.Sample.Calculator
+  commentId: T:PhaseK4docfx.Sample.Calculator
+  href: PhaseK4docfx.Sample.Calculator.html
+  name: Calculator
+  nameWithType: Calculator
+  fullName: PhaseK4docfx.Sample.Calculator
+- uid: PhaseK4docfx.Sample.StringFormatter
+  commentId: T:PhaseK4docfx.Sample.StringFormatter
+  href: PhaseK4docfx.Sample.StringFormatter.html
+  name: StringFormatter
+  nameWithType: StringFormatter
+  fullName: PhaseK4docfx.Sample.StringFormatter
+- uid: PhaseK4docfx.Sample
+  commentId: N:PhaseK4docfx.Sample
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample
+  nameWithType: PhaseK4docfx.Sample
+  fullName: PhaseK4docfx.Sample
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html

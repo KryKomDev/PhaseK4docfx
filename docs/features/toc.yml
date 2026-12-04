@@ -1,0 +1,8 @@
+- name: Responsive Images & Sizing
+  href: responsive-images.md
+- name: Custom Callouts
+  href: custom-callouts.md
+- name: Accent Color
+  href: accent-color.md
+- name: Reworked API Layout
+  href: reworked-api-layout.md

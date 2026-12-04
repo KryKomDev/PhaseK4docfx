@@ -1,0 +1,44 @@
+name: Release Template
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Resolve release tag
+        id: meta
+        run: |
+          TAG="${{ inputs.tag || github.ref_name }}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Package template archives
+        run: |
+          mkdir -p dist
+          (cd template && zip -r ../dist/phasek4docfx-template.zip .)
+          tar -czf dist/phasek4docfx-template.tar.gz -C template .
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: PhaseK4docfx ${{ steps.meta.outputs.tag }}
+          generate_release_notes: true
+          files: |
+            dist/phasek4docfx-template.zip
+            dist/phasek4docfx-template.tar.gz

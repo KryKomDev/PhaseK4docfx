@@ -1,0 +1,394 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  id: GridCell
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  children:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
+  langs:
+  - csharp
+  - vb
+  name: GridCell
+  nameWithType: GridCell
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  type: Struct
+  source:
+    id: GridCell
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 121
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  summary: Represents a single grid cell within a geometric mosaic layout.
+  example: []
+  syntax:
+    content: 'public readonly struct GridCell : IMosaicTile'
+    content.vb: Public Structure GridCell Implements IMosaicTile
+  implements:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+  commentId: P:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+  id: Columns
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  langs:
+  - csharp
+  - vb
+  name: Columns
+  nameWithType: GridCell.Columns
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+  type: Property
+  source:
+    id: Columns
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 124
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  summary: Gets the tile width in grid units.
+  example: []
+  syntax:
+    content: public int Columns { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Columns As Integer
+  overload: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns*
+  implements:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
+  commentId: P:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
+  id: Rows
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  langs:
+  - csharp
+  - vb
+  name: Rows
+  nameWithType: GridCell.Rows
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
+  type: Property
+  source:
+    id: Rows
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 127
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  summary: Gets the tile height in grid units.
+  example: []
+  syntax:
+    content: public int Rows { get; init; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Rows As Integer
+  overload: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows*
+references:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  commentId: N:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  nameWithType: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.html
+  name: IMosaicTile
+  nameWithType: IMosaicTile
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns*
+  commentId: Overload:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.html#PhaseK4docfx_Sample_VeryLong_NestedNamespace_ForLayoutVerification_GridCell_Columns
+  name: Columns
+  nameWithType: GridCell.Columns
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  commentId: P:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.html#PhaseK4docfx_Sample_VeryLong_NestedNamespace_ForLayoutVerification_IMosaicTile_Columns
+  name: Columns
+  nameWithType: IMosaicTile.Columns
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows*
+  commentId: Overload:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.html#PhaseK4docfx_Sample_VeryLong_NestedNamespace_ForLayoutVerification_GridCell_Rows
+  name: Rows
+  nameWithType: GridCell.Rows
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows

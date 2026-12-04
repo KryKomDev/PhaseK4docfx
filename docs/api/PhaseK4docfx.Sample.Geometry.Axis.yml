@@ -1,0 +1,114 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.Geometry.Axis
+  commentId: T:PhaseK4docfx.Sample.Geometry.Axis
+  id: Axis
+  parent: PhaseK4docfx.Sample.Geometry
+  children:
+  - PhaseK4docfx.Sample.Geometry.Axis.X
+  - PhaseK4docfx.Sample.Geometry.Axis.Y
+  langs:
+  - csharp
+  - vb
+  name: Axis
+  nameWithType: Axis
+  fullName: PhaseK4docfx.Sample.Geometry.Axis
+  type: Enum
+  source:
+    id: Axis
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 55
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Identifies a primary Cartesian axis.
+  example: []
+  syntax:
+    content: public enum Axis
+    content.vb: Public Enum Axis
+- uid: PhaseK4docfx.Sample.Geometry.Axis.X
+  commentId: F:PhaseK4docfx.Sample.Geometry.Axis.X
+  id: X
+  parent: PhaseK4docfx.Sample.Geometry.Axis
+  langs:
+  - csharp
+  - vb
+  name: X
+  nameWithType: Axis.X
+  fullName: PhaseK4docfx.Sample.Geometry.Axis.X
+  type: Field
+  source:
+    id: X
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 58
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Horizontal X axis.
+  example: []
+  syntax:
+    content: X = 0
+    return:
+      type: PhaseK4docfx.Sample.Geometry.Axis
+- uid: PhaseK4docfx.Sample.Geometry.Axis.Y
+  commentId: F:PhaseK4docfx.Sample.Geometry.Axis.Y
+  id: Y
+  parent: PhaseK4docfx.Sample.Geometry.Axis
+  langs:
+  - csharp
+  - vb
+  name: Y
+  nameWithType: Axis.Y
+  fullName: PhaseK4docfx.Sample.Geometry.Axis.Y
+  type: Field
+  source:
+    id: Y
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 60
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Vertical Y axis.
+  example: []
+  syntax:
+    content: Y = 1
+    return:
+      type: PhaseK4docfx.Sample.Geometry.Axis
+references:
+- uid: PhaseK4docfx.Sample.Geometry
+  commentId: N:PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.Geometry
+  nameWithType: PhaseK4docfx.Sample.Geometry
+  fullName: PhaseK4docfx.Sample.Geometry
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+- uid: PhaseK4docfx.Sample.Geometry.Axis
+  commentId: T:PhaseK4docfx.Sample.Geometry.Axis
+  parent: PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.Sample.Geometry.Axis.html
+  name: Axis
+  nameWithType: Axis
+  fullName: PhaseK4docfx.Sample.Geometry.Axis

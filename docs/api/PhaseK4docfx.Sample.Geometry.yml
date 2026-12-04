@@ -1,0 +1,76 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.Geometry
+  commentId: N:PhaseK4docfx.Sample.Geometry
+  id: PhaseK4docfx.Sample.Geometry
+  children:
+  - PhaseK4docfx.Sample.Geometry.Axis
+  - PhaseK4docfx.Sample.Geometry.IShape
+  - PhaseK4docfx.Sample.Geometry.Point2D
+  - PhaseK4docfx.Sample.Geometry.Rectangle
+  langs:
+  - csharp
+  - vb
+  name: PhaseK4docfx.Sample.Geometry
+  nameWithType: PhaseK4docfx.Sample.Geometry
+  fullName: PhaseK4docfx.Sample.Geometry
+  type: Namespace
+  assemblies:
+  - PhaseK4docfx.Sample
+references:
+- uid: PhaseK4docfx.Sample.Geometry.Axis
+  commentId: T:PhaseK4docfx.Sample.Geometry.Axis
+  parent: PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.Sample.Geometry.Axis.html
+  name: Axis
+  nameWithType: Axis
+  fullName: PhaseK4docfx.Sample.Geometry.Axis
+- uid: PhaseK4docfx.Sample.Geometry.IShape
+  commentId: T:PhaseK4docfx.Sample.Geometry.IShape
+  parent: PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.Sample.Geometry.IShape.html
+  name: IShape
+  nameWithType: IShape
+  fullName: PhaseK4docfx.Sample.Geometry.IShape
+- uid: PhaseK4docfx.Sample.Geometry.Point2D
+  commentId: T:PhaseK4docfx.Sample.Geometry.Point2D
+  href: PhaseK4docfx.Sample.Geometry.Point2D.html
+  name: Point2D
+  nameWithType: Point2D
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D
+- uid: PhaseK4docfx.Sample.Geometry.Rectangle
+  commentId: T:PhaseK4docfx.Sample.Geometry.Rectangle
+  href: PhaseK4docfx.Sample.Geometry.Rectangle.html
+  name: Rectangle
+  nameWithType: Rectangle
+  fullName: PhaseK4docfx.Sample.Geometry.Rectangle
+- uid: PhaseK4docfx.Sample.Geometry
+  commentId: N:PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.Geometry
+  nameWithType: PhaseK4docfx.Sample.Geometry
+  fullName: PhaseK4docfx.Sample.Geometry
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html

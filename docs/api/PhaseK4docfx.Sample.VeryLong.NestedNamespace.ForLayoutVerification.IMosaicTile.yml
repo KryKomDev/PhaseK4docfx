@@ -1,0 +1,127 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  id: IMosaicTile
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  children:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  langs:
+  - csharp
+  - vb
+  name: IMosaicTile
+  nameWithType: IMosaicTile
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  type: Interface
+  source:
+    id: IMosaicTile
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 112
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  summary: Contract for rectangular mosaic tile descriptors.
+  example: []
+  syntax:
+    content: public interface IMosaicTile
+    content.vb: Public Interface IMosaicTile
+  derivedClasses:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  commentId: P:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  id: Columns
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  langs:
+  - csharp
+  - vb
+  name: Columns
+  nameWithType: IMosaicTile.Columns
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  type: Property
+  source:
+    id: Columns
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 115
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  summary: Gets the tile width in grid units.
+  example: []
+  syntax:
+    content: int Columns { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: ReadOnly Property Columns As Integer
+  overload: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns*
+references:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  commentId: N:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  nameWithType: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns*
+  commentId: Overload:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.html#PhaseK4docfx_Sample_VeryLong_NestedNamespace_ForLayoutVerification_IMosaicTile_Columns
+  name: Columns
+  nameWithType: IMosaicTile.Columns
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.Columns
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

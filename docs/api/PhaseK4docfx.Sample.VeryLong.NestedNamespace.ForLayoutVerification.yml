@@ -1,0 +1,85 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  commentId: N:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  id: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  children:
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  - PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester
+  langs:
+  - csharp
+  - vb
+  name: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  nameWithType: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  type: Namespace
+  assemblies:
+  - PhaseK4docfx.Sample
+references:
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile.html
+  name: IMosaicTile
+  nameWithType: IMosaicTile
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.IMosaicTile
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+  parent: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.html
+  name: GridCell
+  nameWithType: GridCell
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester
+  commentId: T:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester
+  href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester.html
+  name: LayoutStressTester
+  nameWithType: LayoutStressTester
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.LayoutStressTester
+- uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  commentId: N:PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  nameWithType: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong
+    name: VeryLong
+    href: PhaseK4docfx.Sample.VeryLong.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace
+    name: NestedNamespace
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification
+    name: ForLayoutVerification
+    href: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.html

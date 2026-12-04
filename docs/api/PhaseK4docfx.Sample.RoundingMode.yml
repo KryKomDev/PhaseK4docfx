@@ -1,0 +1,106 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.RoundingMode
+  commentId: T:PhaseK4docfx.Sample.RoundingMode
+  id: RoundingMode
+  parent: PhaseK4docfx.Sample
+  children:
+  - PhaseK4docfx.Sample.RoundingMode.AwayFromZero
+  - PhaseK4docfx.Sample.RoundingMode.ToEven
+  langs:
+  - csharp
+  - vb
+  name: RoundingMode
+  nameWithType: RoundingMode
+  fullName: PhaseK4docfx.Sample.RoundingMode
+  type: Enum
+  source:
+    id: RoundingMode
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 11
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample
+  summary: Specifies how numeric outputs are rounded.
+  example: []
+  syntax:
+    content: public enum RoundingMode
+    content.vb: Public Enum RoundingMode
+- uid: PhaseK4docfx.Sample.RoundingMode.ToEven
+  commentId: F:PhaseK4docfx.Sample.RoundingMode.ToEven
+  id: ToEven
+  parent: PhaseK4docfx.Sample.RoundingMode
+  langs:
+  - csharp
+  - vb
+  name: ToEven
+  nameWithType: RoundingMode.ToEven
+  fullName: PhaseK4docfx.Sample.RoundingMode.ToEven
+  type: Field
+  source:
+    id: ToEven
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 14
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample
+  summary: Round toward the nearest even number.
+  example: []
+  syntax:
+    content: ToEven = 0
+    return:
+      type: PhaseK4docfx.Sample.RoundingMode
+- uid: PhaseK4docfx.Sample.RoundingMode.AwayFromZero
+  commentId: F:PhaseK4docfx.Sample.RoundingMode.AwayFromZero
+  id: AwayFromZero
+  parent: PhaseK4docfx.Sample.RoundingMode
+  langs:
+  - csharp
+  - vb
+  name: AwayFromZero
+  nameWithType: RoundingMode.AwayFromZero
+  fullName: PhaseK4docfx.Sample.RoundingMode.AwayFromZero
+  type: Field
+  source:
+    id: AwayFromZero
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 16
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample
+  summary: Round away from zero.
+  example: []
+  syntax:
+    content: AwayFromZero = 1
+    return:
+      type: PhaseK4docfx.Sample.RoundingMode
+references:
+- uid: PhaseK4docfx.Sample
+  commentId: N:PhaseK4docfx.Sample
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample
+  nameWithType: PhaseK4docfx.Sample
+  fullName: PhaseK4docfx.Sample
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+- uid: PhaseK4docfx.Sample.RoundingMode
+  commentId: T:PhaseK4docfx.Sample.RoundingMode
+  parent: PhaseK4docfx.Sample
+  href: PhaseK4docfx.Sample.RoundingMode.html
+  name: RoundingMode
+  nameWithType: RoundingMode
+  fullName: PhaseK4docfx.Sample.RoundingMode

@@ -1,0 +1,408 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.Geometry.Point2D
+  commentId: T:PhaseK4docfx.Sample.Geometry.Point2D
+  id: Point2D
+  parent: PhaseK4docfx.Sample.Geometry
+  children:
+  - PhaseK4docfx.Sample.Geometry.Point2D.#ctor(System.Double,System.Double)
+  - PhaseK4docfx.Sample.Geometry.Point2D.X
+  - PhaseK4docfx.Sample.Geometry.Point2D.Y
+  langs:
+  - csharp
+  - vb
+  name: Point2D
+  nameWithType: Point2D
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D
+  type: Struct
+  source:
+    id: Point2D
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 75
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Represents an immutable point in 2D space.
+  example: []
+  syntax:
+    content: public readonly struct Point2D
+    content.vb: Public Structure Point2D
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.X
+  commentId: P:PhaseK4docfx.Sample.Geometry.Point2D.X
+  id: X
+  parent: PhaseK4docfx.Sample.Geometry.Point2D
+  langs:
+  - csharp
+  - vb
+  name: X
+  nameWithType: Point2D.X
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.X
+  type: Property
+  source:
+    id: X
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 78
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Gets the X coordinate.
+  example: []
+  syntax:
+    content: public double X { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property X As Double
+  overload: PhaseK4docfx.Sample.Geometry.Point2D.X*
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.Y
+  commentId: P:PhaseK4docfx.Sample.Geometry.Point2D.Y
+  id: Y
+  parent: PhaseK4docfx.Sample.Geometry.Point2D
+  langs:
+  - csharp
+  - vb
+  name: Y
+  nameWithType: Point2D.Y
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.Y
+  type: Property
+  source:
+    id: Y
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 81
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Gets the Y coordinate.
+  example: []
+  syntax:
+    content: public double Y { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public ReadOnly Property Y As Double
+  overload: PhaseK4docfx.Sample.Geometry.Point2D.Y*
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.#ctor(System.Double,System.Double)
+  commentId: M:PhaseK4docfx.Sample.Geometry.Point2D.#ctor(System.Double,System.Double)
+  id: '#ctor(System.Double,System.Double)'
+  parent: PhaseK4docfx.Sample.Geometry.Point2D
+  langs:
+  - csharp
+  - vb
+  name: Point2D(double, double)
+  nameWithType: Point2D.Point2D(double, double)
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.Point2D(double, double)
+  type: Constructor
+  source:
+    id: .ctor
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 84
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Initializes a new <xref href="PhaseK4docfx.Sample.Geometry.Point2D" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Point2D(double x, double y)
+    parameters:
+    - id: x
+      type: System.Double
+    - id: y
+      type: System.Double
+    content.vb: Public Sub New(x As Double, y As Double)
+  overload: PhaseK4docfx.Sample.Geometry.Point2D.#ctor*
+  nameWithType.vb: Point2D.New(Double, Double)
+  fullName.vb: PhaseK4docfx.Sample.Geometry.Point2D.New(Double, Double)
+  name.vb: New(Double, Double)
+references:
+- uid: PhaseK4docfx.Sample.Geometry
+  commentId: N:PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.Geometry
+  nameWithType: PhaseK4docfx.Sample.Geometry
+  fullName: PhaseK4docfx.Sample.Geometry
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.X*
+  commentId: Overload:PhaseK4docfx.Sample.Geometry.Point2D.X
+  href: PhaseK4docfx.Sample.Geometry.Point2D.html#PhaseK4docfx_Sample_Geometry_Point2D_X
+  name: X
+  nameWithType: Point2D.X
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.X
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.Y*
+  commentId: Overload:PhaseK4docfx.Sample.Geometry.Point2D.Y
+  href: PhaseK4docfx.Sample.Geometry.Point2D.html#PhaseK4docfx_Sample_Geometry_Point2D_Y
+  name: Y
+  nameWithType: Point2D.Y
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.Y
+- uid: PhaseK4docfx.Sample.Geometry.Point2D
+  commentId: T:PhaseK4docfx.Sample.Geometry.Point2D
+  href: PhaseK4docfx.Sample.Geometry.Point2D.html
+  name: Point2D
+  nameWithType: Point2D
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D
+- uid: PhaseK4docfx.Sample.Geometry.Point2D.#ctor*
+  commentId: Overload:PhaseK4docfx.Sample.Geometry.Point2D.#ctor
+  href: PhaseK4docfx.Sample.Geometry.Point2D.html#PhaseK4docfx_Sample_Geometry_Point2D__ctor_System_Double_System_Double_
+  name: Point2D
+  nameWithType: Point2D.Point2D
+  fullName: PhaseK4docfx.Sample.Geometry.Point2D.Point2D
+  nameWithType.vb: Point2D.New
+  fullName.vb: PhaseK4docfx.Sample.Geometry.Point2D.New
+  name.vb: New

@@ -1,0 +1,110 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.Geometry.IShape
+  commentId: T:PhaseK4docfx.Sample.Geometry.IShape
+  id: IShape
+  parent: PhaseK4docfx.Sample.Geometry
+  children:
+  - PhaseK4docfx.Sample.Geometry.IShape.Area
+  langs:
+  - csharp
+  - vb
+  name: IShape
+  nameWithType: IShape
+  fullName: PhaseK4docfx.Sample.Geometry.IShape
+  type: Interface
+  source:
+    id: IShape
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 66
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Represents a closed 2D geometric shape.
+  example: []
+  syntax:
+    content: public interface IShape
+    content.vb: Public Interface IShape
+  derivedClasses:
+  - PhaseK4docfx.Sample.Geometry.Rectangle
+- uid: PhaseK4docfx.Sample.Geometry.IShape.Area
+  commentId: M:PhaseK4docfx.Sample.Geometry.IShape.Area
+  id: Area
+  parent: PhaseK4docfx.Sample.Geometry.IShape
+  langs:
+  - csharp
+  - vb
+  name: Area()
+  nameWithType: IShape.Area()
+  fullName: PhaseK4docfx.Sample.Geometry.IShape.Area()
+  type: Method
+  source:
+    id: Area
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 69
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample.Geometry
+  summary: Computes the area of the shape.
+  example: []
+  syntax:
+    content: double Area()
+    return:
+      type: System.Double
+    content.vb: Function Area() As Double
+  overload: PhaseK4docfx.Sample.Geometry.IShape.Area*
+references:
+- uid: PhaseK4docfx.Sample.Geometry
+  commentId: N:PhaseK4docfx.Sample.Geometry
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample.Geometry
+  nameWithType: PhaseK4docfx.Sample.Geometry
+  fullName: PhaseK4docfx.Sample.Geometry
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  - name: .
+  - uid: PhaseK4docfx.Sample.Geometry
+    name: Geometry
+    href: PhaseK4docfx.Sample.Geometry.html
+- uid: PhaseK4docfx.Sample.Geometry.IShape.Area*
+  commentId: Overload:PhaseK4docfx.Sample.Geometry.IShape.Area
+  href: PhaseK4docfx.Sample.Geometry.IShape.html#PhaseK4docfx_Sample_Geometry_IShape_Area
+  name: Area
+  nameWithType: IShape.Area
+  fullName: PhaseK4docfx.Sample.Geometry.IShape.Area
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

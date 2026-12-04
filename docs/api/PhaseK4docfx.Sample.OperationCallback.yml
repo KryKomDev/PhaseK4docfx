@@ -1,0 +1,71 @@
+### YamlMime:ManagedReference
+items:
+- uid: PhaseK4docfx.Sample.OperationCallback
+  commentId: T:PhaseK4docfx.Sample.OperationCallback
+  id: OperationCallback
+  parent: PhaseK4docfx.Sample
+  children: []
+  langs:
+  - csharp
+  - vb
+  name: OperationCallback
+  nameWithType: OperationCallback
+  fullName: PhaseK4docfx.Sample.OperationCallback
+  type: Delegate
+  source:
+    id: OperationCallback
+    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    startLine: 6
+  assemblies:
+  - PhaseK4docfx.Sample
+  namespace: PhaseK4docfx.Sample
+  summary: Delegate invoked when a calculation completes.
+  example: []
+  syntax:
+    content: public delegate void OperationCallback(double result)
+    parameters:
+    - id: result
+      type: System.Double
+      description: The computed numeric result.
+    content.vb: Public Delegate Sub OperationCallback(result As Double)
+references:
+- uid: PhaseK4docfx.Sample
+  commentId: N:PhaseK4docfx.Sample
+  href: PhaseK4docfx.html
+  name: PhaseK4docfx.Sample
+  nameWithType: PhaseK4docfx.Sample
+  fullName: PhaseK4docfx.Sample
+  spec.csharp:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+  spec.vb:
+  - uid: PhaseK4docfx
+    name: PhaseK4docfx
+    href: PhaseK4docfx.html
+  - name: .
+  - uid: PhaseK4docfx.Sample
+    name: Sample
+    href: PhaseK4docfx.Sample.html
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
