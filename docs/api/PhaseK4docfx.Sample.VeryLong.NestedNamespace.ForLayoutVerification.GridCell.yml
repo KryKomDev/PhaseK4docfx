@@ -15,8 +15,12 @@ items:
   fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell
   type: Struct
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: GridCell
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 121
   assemblies:
   - PhaseK4docfx.Sample
@@ -47,8 +51,12 @@ items:
   fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Columns
   type: Property
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Columns
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 124
   assemblies:
   - PhaseK4docfx.Sample
@@ -76,8 +84,12 @@ items:
   fullName: PhaseK4docfx.Sample.VeryLong.NestedNamespace.ForLayoutVerification.GridCell.Rows
   type: Property
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Rows
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 127
   assemblies:
   - PhaseK4docfx.Sample

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 DEST="templates/phasek4docfx"
-REPO=""
+REPO="KryKomDev/PhaseK4docfx"
 VERSION="latest"
 LOCAL=0
 

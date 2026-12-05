@@ -18,3 +18,13 @@ Supported formats:
 - **CSS Named Colors**: `royalblue`, `forestgreen`, `darkorange`
 
 The theme computes container backgrounds, contrast text colors, and desaturated dark-mode equivalents automatically from `_accentColor`.
+
+
+## Generated Palette Tokens
+
+| Input Format | Example | Light / Dark Behavior |
+| --- | --- | --- |
+| Hex | `#eae6f0` | Derives header/footer bar and accent container tones |
+| RGB / RGBA | `rgb(103, 61, 145)` | Uses alpha-stripped RGB channels to compute OKLCH chroma and lightness |
+| Named CSS Color | `rebeccapurple` | Resolved via CSS parser before generating `--dfx-*` custom properties |
+| Neutral Grayscale / White | `#ffffff` | Keeps neutral luminance (`C < 0.015`) with pure ink-on-paper contrast |

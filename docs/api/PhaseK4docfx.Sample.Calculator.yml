@@ -15,8 +15,12 @@ items:
   fullName: PhaseK4docfx.Sample.Calculator
   type: Class
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Calculator
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 22
   assemblies:
   - PhaseK4docfx.Sample
@@ -48,8 +52,12 @@ items:
   fullName: PhaseK4docfx.Sample.Calculator.Mode
   type: Property
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Mode
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 27
   assemblies:
   - PhaseK4docfx.Sample
@@ -75,8 +83,12 @@ items:
   fullName: PhaseK4docfx.Sample.Calculator.Add(double, double)
   type: Method
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Add
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 35
   assemblies:
   - PhaseK4docfx.Sample

@@ -3,14 +3,14 @@
   Installs or updates the PhaseK4docfx DocFX template.
 
 .EXAMPLE
-  .\scripts\install-template.ps1 -Repo owner/PhaseK4docfx
-  .\scripts\install-template.ps1 -Repo owner/PhaseK4docfx -Version v1.0.0 -Destination docs\templates\phasek4docfx
+  .\scripts\install-template.ps1 -Repo KryKomDev/PhaseK4docfx
+  .\scripts\install-template.ps1 -Repo KryKomDev/PhaseK4docfx -Version v1.0.0 -Destination docs\templates\phasek4docfx
   .\scripts\install-template.ps1 -Local -Destination C:\my-docs\templates\phasek4docfx
 #>
 [CmdletBinding()]
 param(
   [string]$Destination = "templates/phasek4docfx",
-  [string]$Repo = "",
+  [string]$Repo = "KryKomDev/PhaseK4docfx",
   [string]$Version = "latest",
   [switch]$Local
 )

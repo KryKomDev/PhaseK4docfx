@@ -75,3 +75,15 @@ For example:
 This renders as:
 
 ?[KryKom Logo](../images/KRYKOM-oneline-masked-b.png)(../images/KRYKOM-oneline-masked-w.png){width=200px}
+
+---
+
+## 3. Image Alignment
+
+You can align images to the left, center, or right using `align=left|center|right` (or shorthand `{left}`, `{center}`, `{right}`), optionally combined with sizing attributes:
+
+```md
+![alt-text](image-url){width=200px align=center}
+?[alt-text](light-url)(dark-url){width=200px align=right}
+![alt-text](image-url){center}
+```

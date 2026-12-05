@@ -14,8 +14,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.IShape
   type: Interface
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: IShape
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 66
   assemblies:
   - PhaseK4docfx.Sample
@@ -39,8 +43,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.IShape.Area()
   type: Method
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Area
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 69
   assemblies:
   - PhaseK4docfx.Sample

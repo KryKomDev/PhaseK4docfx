@@ -15,8 +15,12 @@ items:
   fullName: PhaseK4docfx.Sample.RoundingMode
   type: Enum
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: RoundingMode
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 11
   assemblies:
   - PhaseK4docfx.Sample
@@ -38,8 +42,12 @@ items:
   fullName: PhaseK4docfx.Sample.RoundingMode.ToEven
   type: Field
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: ToEven
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 14
   assemblies:
   - PhaseK4docfx.Sample
@@ -62,8 +70,12 @@ items:
   fullName: PhaseK4docfx.Sample.RoundingMode.AwayFromZero
   type: Field
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: AwayFromZero
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 16
   assemblies:
   - PhaseK4docfx.Sample

@@ -14,8 +14,12 @@ items:
   fullName: PhaseK4docfx.Sample.StringFormatter
   type: Class
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: StringFormatter
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 41
   assemblies:
   - PhaseK4docfx.Sample
@@ -47,8 +51,12 @@ items:
   fullName: PhaseK4docfx.Sample.StringFormatter.Normalize(string)
   type: Method
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Normalize
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 46
   assemblies:
   - PhaseK4docfx.Sample

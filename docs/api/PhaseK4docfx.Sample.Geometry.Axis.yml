@@ -15,8 +15,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Axis
   type: Enum
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Axis
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 55
   assemblies:
   - PhaseK4docfx.Sample
@@ -38,8 +42,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Axis.X
   type: Field
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: X
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 58
   assemblies:
   - PhaseK4docfx.Sample
@@ -62,8 +70,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Axis.Y
   type: Field
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Y
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 60
   assemblies:
   - PhaseK4docfx.Sample

@@ -16,8 +16,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Point2D
   type: Struct
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Point2D
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 75
   assemblies:
   - PhaseK4docfx.Sample
@@ -46,8 +50,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Point2D.X
   type: Property
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: X
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 78
   assemblies:
   - PhaseK4docfx.Sample
@@ -73,8 +81,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Point2D.Y
   type: Property
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: Y
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 81
   assemblies:
   - PhaseK4docfx.Sample
@@ -100,8 +112,12 @@ items:
   fullName: PhaseK4docfx.Sample.Geometry.Point2D.Point2D(double, double)
   type: Constructor
   source:
+    remote:
+      path: src/PhaseK4docfx.Sample/SampleTypes.cs
+      branch: main
+      repo: https://github.com/KryKomDev/PhaseK4docfx.git
     id: .ctor
-    path: C:\Users\krystof\Desktop\projects\dokefeks\src\PhaseK4docfx.Sample\SampleTypes.cs
+    path: ../src/PhaseK4docfx.Sample/SampleTypes.cs
     startLine: 84
   assemblies:
   - PhaseK4docfx.Sample

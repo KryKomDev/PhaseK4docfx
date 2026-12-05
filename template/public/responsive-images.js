@@ -1,4 +1,5 @@
 const VALID_DIMENSION_RE = /^(?:auto|\d+(?:\.\d+)?(?:px|%|em|rem|vw|vh|ch|vmin|vmax)?)$/i;
+const VALID_ALIGN_RE = /^(?:left|center|right)$/i;
 
 function isInsideCode(node) {
   let cur = node.parentElement;
@@ -12,18 +13,38 @@ function isInsideCode(node) {
   return false;
 }
 
-export function parseSizeAttributes(attrText) {
+export function parseImageAttributes(attrText) {
   if (!attrText || typeof attrText !== "string") return null;
-  const dims = {};
-  const pairRe = /\b(width|height)\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s}]+))/gi;
+  const attrs = {};
+
+  const pairRe = /\b(width|height|align)\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s}]+))/gi;
   let match;
   while ((match = pairRe.exec(attrText)) !== null) {
     const key = match[1].toLowerCase();
     const rawVal = (match[2] || match[3] || match[4] || "").trim();
-    if (!VALID_DIMENSION_RE.test(rawVal)) continue;
-    dims[key] = /^\d+(?:\.\d+)?$/.test(rawVal) ? `${rawVal}px` : rawVal;
+    if (key === "align") {
+      if (VALID_ALIGN_RE.test(rawVal)) {
+        attrs.align = rawVal.toLowerCase();
+      }
+    } else if (VALID_DIMENSION_RE.test(rawVal)) {
+      attrs[key] = /^\d+(?:\.\d+)?$/.test(rawVal) ? `${rawVal}px` : rawVal;
+    }
   }
-  return Object.keys(dims).length > 0 ? dims : null;
+
+  // Also allow shorthand {left}, {center}, {right} or {.left}, {.center}, {.right}
+  if (!attrs.align) {
+    const stripped = attrText.replace(pairRe, " ");
+    const shorthandMatch = /(?:^|\s)\.?((?:left|center|right))(?=\s|$)/i.exec(stripped);
+    if (shorthandMatch) {
+      attrs.align = shorthandMatch[1].toLowerCase();
+    }
+  }
+
+  return Object.keys(attrs).length > 0 ? attrs : null;
+}
+
+export function parseSizeAttributes(attrText) {
+  return parseImageAttributes(attrText);
 }
 
 export function applyDimensions(img, dims) {
@@ -34,24 +55,35 @@ export function applyDimensions(img, dims) {
   }
   if (dims.height) {
     img.style.height = dims.height;
+    if (!dims.width) {
+      img.style.width = "auto";
+    }
   } else if (dims.width) {
     img.style.height = "auto";
   }
 }
 
-function createResponsiveImg(src, alt, themeClass, dims) {
+export function applyImageAttributes(img, attrs) {
+  if (!attrs) return;
+  applyDimensions(img, attrs);
+  if (attrs.align) {
+    img.classList.add(`phasek4docfx-align-${attrs.align}`);
+  }
+}
+
+function createResponsiveImg(src, alt, themeClass, attrs) {
   const img = document.createElement("img");
   img.src = src;
   img.alt = alt;
   img.className = `${themeClass} img-fluid`;
-  applyDimensions(img, dims);
+  applyImageAttributes(img, attrs);
   return img;
 }
 
 /**
  * Transforms:
- * 1. ?[alt](light-url)(dark-url) and ?[alt](light-url)(dark-url){width=... height=...}
- * 2. ![alt](url){width=... height=...}
+ * 1. ?[alt](light-url)(dark-url) and ?[alt](light-url)(dark-url){width=... height=... align=...}
+ * 2. ![alt](url){width=... height=... align=...} (also supports shorthand {left|center|right})
  */
 export function applyResponsiveImages(root) {
   if (!root) return;
@@ -73,7 +105,7 @@ export function applyResponsiveImages(root) {
     const darkUrl = nextMatch[1].trim();
     if (!lightUrl || !darkUrl) continue;
 
-    const dims = nextMatch[2] ? parseSizeAttributes(nextMatch[2]) : null;
+    const attrs = nextMatch[2] ? parseImageAttributes(nextMatch[2]) : null;
     const alt = anchor.textContent || "";
 
     // Trim trailing '?' from previous text node
@@ -81,8 +113,8 @@ export function applyResponsiveImages(root) {
     // Trim '(darkUrl){...}' from next text node
     next.nodeValue = next.nodeValue.slice(nextMatch[0].length);
 
-    const lightImg = createResponsiveImg(lightUrl, alt, "light-theme-only", dims);
-    const darkImg = createResponsiveImg(darkUrl, alt, "dark-theme-only", dims);
+    const lightImg = createResponsiveImg(lightUrl, alt, "light-theme-only", attrs);
+    const darkImg = createResponsiveImg(darkUrl, alt, "dark-theme-only", attrs);
 
     const parent = anchor.parentNode;
     parent.insertBefore(lightImg, anchor);
@@ -90,20 +122,20 @@ export function applyResponsiveImages(root) {
     parent.removeChild(anchor);
   }
 
-  // Pass 2: Standard images followed by {width=... height=...}
+  // Pass 2: Standard images followed by {width=... height=... align=...}
   const images = Array.from(root.querySelectorAll("img"));
   for (const img of images) {
     if (isInsideCode(img)) continue;
     const next = img.nextSibling;
     if (!next || next.nodeType !== Node.TEXT_NODE) continue;
 
-    const sizeMatch = /^\s*\{([^}]+)\}/.exec(next.nodeValue);
-    if (!sizeMatch) continue;
+    const attrMatch = /^\s*\{([^}]+)\}/.exec(next.nodeValue);
+    if (!attrMatch) continue;
 
-    const dims = parseSizeAttributes(sizeMatch[1]);
-    if (!dims) continue;
+    const attrs = parseImageAttributes(attrMatch[1]);
+    if (!attrs) continue;
 
-    applyDimensions(img, dims);
-    next.nodeValue = next.nodeValue.slice(sizeMatch[0].length);
+    applyImageAttributes(img, attrs);
+    next.nodeValue = next.nodeValue.slice(attrMatch[0].length);
   }
 }
