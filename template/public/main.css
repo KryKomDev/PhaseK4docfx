@@ -76,6 +76,10 @@ body {
   line-height: 1.55;
 }
 
+html {
+  overflow-x: clip;
+}
+
 body {
   min-height: 100vh;
   display: flex;
@@ -452,6 +456,7 @@ main.container-xxl > .content {
   }
 
   main.container-xxl > .toc-offcanvas {
+    position: sticky !important;
     grid-column: 1;
     background-color: var(--dfx-bg);
     border: 1px solid var(--dfx-pane-line);
@@ -460,6 +465,15 @@ main.container-xxl > .content {
     max-width: 265px !important;
     top: calc(2.4rem + 0.75rem) !important;
     max-height: calc(100vh - 2.4rem - 1.5rem) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  main.container-xxl > .toc-offcanvas .offcanvas-md,
+  main.container-xxl > .toc-offcanvas .offcanvas-body,
+  main.container-xxl > .toc-offcanvas .toc {
+    height: auto !important;
+    overflow: visible !important;
   }
 
   main.container-xxl > .content {
@@ -469,10 +483,13 @@ main.container-xxl > .content {
   }
 
   main.container-xxl > .affix {
+    position: sticky !important;
     grid-column: 3;
     width: 230px !important;
     top: calc(2.4rem + 0.75rem) !important;
     max-height: calc(100vh - 2.4rem - 1.5rem) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
   }
 }
 
@@ -497,6 +514,13 @@ main.container-xxl > .content {
 
   .toc-offcanvas .offcanvas-body {
     padding: 0.75rem 1rem;
+    flex: 1 1 auto;
+    height: auto !important;
+    overflow-y: auto !important;
+  }
+
+  .toc-offcanvas .toc {
+    height: auto !important;
   }
 
   main.container-xxl > .content {
