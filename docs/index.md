@@ -2,6 +2,8 @@
 title: PhaseK4docfx Documentation
 ---
 
+# PhaseK4docfx
+
 <div class="phasek4docfx-hero">
 
 A sharp geometric DocFX template, with dynamic accent theming, custom callouts, theme-responsive images, and a namespace-centric API explorer.
@@ -13,7 +15,11 @@ A sharp geometric DocFX template, with dynamic accent theming, custom callouts, 
   </div>
   <div class="phasek4docfx-card">
     <strong>Custom Callouts</strong>
-    <p class="mb-0 mt-1">Override predefined headings or add new callouts with Material Symbols Sharp icons.</p>
+    <p class="mb-0 mt-1">Override predefined headings, colors, and outline styles, or add custom callouts with Material Symbols Sharp icons.</p>
+  </div>
+  <div class="phasek4docfx-card">
+    <strong>Typography & Headings</strong>
+    <p class="mb-0 mt-1">Configure content fonts, external/local font sources, heading spacing, sizes, capitalization, and colors.</p>
   </div>
   <div class="phasek4docfx-card">
     <strong>Responsive Images</strong>

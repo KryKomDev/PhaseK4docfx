@@ -5,7 +5,8 @@ A Terminal UI (TUI) styled DocFX template layered over `modern`, featuring dynam
 ## Features
 
 - **Accent Color** ([spec](specs/accent-color.md)): Set `_accentColor` (Hex, `rgb()`/`rgba()`, or CSS named color) in `docfx.json` to dynamically theme light and dark modes.
-- **Custom Callouts** ([spec](specs/custom-callouts.md)): Override predefined callout headings (`_calloutNoteHeading`, etc.) or add custom callouts with `_customCallouts` and Material Symbols Sharp icons.
+- **Custom Callouts** ([spec](specs/custom-callouts.md)): Override predefined callout headings (`_calloutNoteHeading`, etc.) and accent colors (`_calloutNoteColor`, etc.), configure `_calloutOutlineStyle`, or add custom callouts with `_customCallouts` and Material Symbols Sharp icons.
+- **Typography & Headings** ([spec](specs/typography.md)): Customize `_contentFont`, load external/local `_fontSources`, adjust `_headingSpacing`, and configure heading sizes, capitalization, and colors with `_headings`.
 - **Responsive Images & Sizing** ([spec](specs/responsive-images.md)): Use `?[alt](light-url)(dark-url)`, `.light-theme-only`/`.dark-theme-only`, and `{width=... height=...}`.
 - **Reworked API Layout** ([spec](specs/reworked-api-layout.md)): Set `_reworkedApiLayout: true` for a full-width Namespaces Explorer with member-count badges, background-loaded descriptions, and a flattened active-namespace sidebar TOC.
 

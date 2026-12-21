@@ -62,14 +62,31 @@
       "_calloutImportantHeading": "Crucial",
       "_calloutWarningHeading": "Attention",
       "_calloutCautionHeading": "Danger",
+      "_calloutNoteColor": "#4493f8",
+      "_calloutTipColor": "#3fb950",
+      "_calloutImportantColor": "#aa5dff",
+      "_calloutWarningColor": "#ffb628",
+      "_calloutCautionColor": "#ff2734",
       "_customCallouts": [
         {
           "name": "todo",
           "heading": "Things to Do",
-          "color": "#e91e63",
-          "icon": "checklist"
+          "color": "#c1bacf",
+          "icon": "checklist",
+          "outlineStyle": "dashed"
         }
-      ]
+      ],
+      "_contentFont": "\"JetBrains Mono\", monospace",
+      "_fontSources": [
+        "https://fonts.googleapis.com/css2?family=JetBrains+Mono&family=Space+Grotesk&display=swap"
+      ],
+      "_headingSpacing": "relaxed",
+      "_headings": {
+        "sizeScale": 1.3,
+        "transform": "none",
+        "weight": "900",
+        "color": { "dark": "#c1bacf", "light": "#221633" }
+      }
     },
     "dest": "_site"
   }

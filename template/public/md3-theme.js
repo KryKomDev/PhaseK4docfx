@@ -319,6 +319,107 @@
     );
   }
 
+  var FONT_PRESETS = {
+    mono: "var(--dfx-font-mono)",
+    sans: '"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    serif: 'Georgia, Cambria, "Times New Roman", Times, serif'
+  };
+
+  var HEADING_SPACING_PRESETS = {
+    compact: 0.75,
+    normal: 1,
+    relaxed: 1.35,
+    loose: 1.65
+  };
+
+  var CALLOUT_OUTLINE_STYLES = {
+    left: true,
+    full: true,
+    none: true,
+    solid: true,
+    dashed: true,
+    dotted: true
+  };
+
+  function resolveContentFont(value) {
+    if (!value || typeof value !== "string") return null;
+    var trimmed = value.trim();
+    if (!trimmed) return null;
+    return FONT_PRESETS[trimmed.toLowerCase()] || trimmed;
+  }
+
+  function resolveSpacingScale(value) {
+    if (value === null || value === undefined || value === "") return null;
+    if (typeof value === "number" && isFinite(value) && value >= 0) {
+      return value;
+    }
+    if (typeof value === "string") {
+      var trimmed = value.trim().toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(HEADING_SPACING_PRESETS, trimmed)) {
+        return HEADING_SPACING_PRESETS[trimmed];
+      }
+      var num = Number(trimmed);
+      if (isFinite(num) && num >= 0 && trimmed !== "") {
+        return num;
+      }
+    }
+    return null;
+  }
+
+  function resolveHeadingColor(value, mode) {
+    if (value === null || value === undefined) return null;
+    var raw = value;
+    if (typeof value === "object") {
+      raw = mode === "dark"
+        ? (value.dark !== undefined ? value.dark : value.light)
+        : (value.light !== undefined ? value.light : value.dark);
+    }
+    if (typeof raw !== "string") return null;
+    var trimmed = raw.trim();
+    if (!trimmed) return null;
+    var lower = trimmed.toLowerCase();
+    if (lower === "accent") return "var(--dfx-accent)";
+    if (lower === "muted") return "var(--dfx-ink-muted)";
+    if (lower === "ink") return "var(--dfx-ink)";
+    if (lower === "body") return "var(--dfx-ink-body)";
+    return trimmed;
+  }
+
+  function buildHeadingVars(headingsConfig, mode) {
+    var lines = [];
+    if (!headingsConfig || typeof headingsConfig !== "object") return lines;
+
+    var globalTransform = headingsConfig.transform || headingsConfig.capitalization;
+    var levels = ["h1", "h2", "h3", "h4", "h5", "h6"];
+    for (var i = 0; i < levels.length; i++) {
+      var lvl = levels[i];
+      var cfg = headingsConfig[lvl] && typeof headingsConfig[lvl] === "object" ? headingsConfig[lvl] : {};
+
+      var size = cfg.size !== undefined ? cfg.size : null;
+      var weight = cfg.weight !== undefined ? cfg.weight : headingsConfig.weight;
+      var lineHeight = cfg.lineHeight !== undefined ? cfg.lineHeight : headingsConfig.lineHeight;
+      var transform = cfg.transform || cfg.capitalization || globalTransform;
+      var letterSpacing = cfg.letterSpacing !== undefined ? cfg.letterSpacing : headingsConfig.letterSpacing;
+      var font = resolveContentFont(cfg.font !== undefined ? cfg.font : headingsConfig.font);
+      var color = resolveHeadingColor(cfg.color !== undefined ? cfg.color : headingsConfig.color, mode);
+
+      if (mode === "light") {
+        if (size !== null && size !== "") lines.push("  --dfx-" + lvl + "-size: " + String(size).trim() + ";");
+        if (weight !== undefined && weight !== null && String(weight).trim() !== "") lines.push("  --dfx-" + lvl + "-weight: " + String(weight).trim() + ";");
+        if (lineHeight !== undefined && lineHeight !== null && String(lineHeight).trim() !== "") lines.push("  --dfx-" + lvl + "-line-height: " + String(lineHeight).trim() + ";");
+        if (transform && String(transform).trim() !== "") lines.push("  --dfx-" + lvl + "-transform: " + String(transform).trim() + ";");
+        if (letterSpacing !== undefined && letterSpacing !== null && String(letterSpacing).trim() !== "") lines.push("  --dfx-" + lvl + "-letter-spacing: " + String(letterSpacing).trim() + ";");
+        if (font) lines.push("  --dfx-" + lvl + "-font: " + font + ";");
+      }
+
+      if (color) {
+        lines.push("  --dfx-" + lvl + "-color: " + color + ";");
+      }
+    }
+
+    return lines;
+  }
+
   function applyThemePalette() {
     var config = readConfig();
     var parsed = parseColor(config.accentColor) || { r: 203, g: 166, b: 247, a: 1 };
@@ -328,6 +429,43 @@
       cssBlock(':root, [data-bs-theme="light"]', palette.light, false) +
       cssBlock('[data-bs-theme="dark"]', palette.dark, true);
 
+    var contentFont = resolveContentFont(config.contentFont);
+    var baseHeadingScale = resolveSpacingScale(config.headingSpacing);
+    var headingTopScale = resolveSpacingScale(config.headingSpacingTop);
+    var headingBottomScale = resolveSpacingScale(config.headingSpacingBottom);
+    var resolvedTop = headingTopScale !== null ? headingTopScale : baseHeadingScale;
+    var resolvedBottom = headingBottomScale !== null ? headingBottomScale : baseHeadingScale;
+
+    var extraVars = [];
+    if (contentFont) {
+      extraVars.push("  --dfx-font-content: " + contentFont + ";");
+    }
+    if (resolvedTop !== null) {
+      extraVars.push("  --dfx-heading-spacing-top: " + resolvedTop + ";");
+    }
+    if (resolvedBottom !== null) {
+      extraVars.push("  --dfx-heading-spacing-bottom: " + resolvedBottom + ";");
+    }
+    if (config.headings && typeof config.headings === "object") {
+      var headingSizeScale = resolveSpacingScale(config.headings.sizeScale);
+      if (headingSizeScale !== null) {
+        extraVars.push("  --dfx-heading-size-scale: " + headingSizeScale + ";");
+      }
+      var lightHeadingVars = buildHeadingVars(config.headings, "light");
+      for (var i = 0; i < lightHeadingVars.length; i++) {
+        extraVars.push(lightHeadingVars[i]);
+      }
+    }
+    if (extraVars.length > 0) {
+      css += ":root {\n" + extraVars.join("\n") + "\n}\n";
+    }
+    if (config.headings && typeof config.headings === "object") {
+      var darkHeadingVars = buildHeadingVars(config.headings, "dark");
+      if (darkHeadingVars.length > 0) {
+        css += '[data-bs-theme="dark"] {\n' + darkHeadingVars.join("\n") + "\n}\n";
+      }
+    }
+
     var styleEl = document.getElementById("phasek4docfx-theme-vars");
     if (!styleEl) {
       styleEl = document.createElement("style");
@@ -335,6 +473,13 @@
       document.head.appendChild(styleEl);
     }
     styleEl.textContent = css;
+
+    if (config.calloutOutlineStyle && typeof config.calloutOutlineStyle === "string") {
+      var outlineStyle = config.calloutOutlineStyle.trim().toLowerCase();
+      if (CALLOUT_OUTLINE_STYLES[outlineStyle]) {
+        document.documentElement.setAttribute("data-phasek4docfx-callout-outline", outlineStyle);
+      }
+    }
 
     if (config.reworkedApiLayout) {
       var pathname = (window.location && window.location.pathname) || "";

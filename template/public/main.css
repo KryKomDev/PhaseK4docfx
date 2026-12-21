@@ -5,6 +5,9 @@
 :root {
   --dfx-radius: 0px;
   --dfx-font-mono: "JetBrains Mono", "Cascadia Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --dfx-font-content: var(--dfx-font-mono);
+  --dfx-heading-spacing-top: 1;
+  --dfx-heading-spacing-bottom: 1;
 }
 
 /* ---------- Theme-Responsive Visibility Helpers ---------- */
@@ -859,59 +862,82 @@ html[data-phasek4docfx-flat-toc="true"] #toc > :not(.phasek4docfx-flat-toc) {
 }
 
 article {
+  font-family: var(--dfx-font-content, var(--dfx-font-mono));
   line-height: 1.7;
 }
 
 article h1 {
-  font-size: 1.55rem;
-  font-weight: 800;
-  line-height: 1.28;
-  color: var(--dfx-ink);
+  font-family: var(--dfx-h1-font, inherit);
+  font-size: var(--dfx-h1-size, calc(1.55rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h1-weight, 800);
+  line-height: var(--dfx-h1-line-height, 1.28);
+  text-transform: var(--dfx-h1-transform, none);
+  letter-spacing: var(--dfx-h1-letter-spacing, normal);
+  color: var(--dfx-h1-color, var(--dfx-ink));
   border: 0 !important;
   margin-top: 0;
-  margin-bottom: 1.05rem;
+  margin-bottom: calc(1.05rem * var(--dfx-heading-spacing-bottom, 1));
 }
 
 article h2 {
-  font-size: 1.18rem;
-  font-weight: 700;
-  line-height: 1.32;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--dfx-ink);
+  font-family: var(--dfx-h2-font, inherit);
+  font-size: var(--dfx-h2-size, calc(1.18rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h2-weight, 700);
+  line-height: var(--dfx-h2-line-height, 1.32);
+  text-transform: var(--dfx-h2-transform, uppercase);
+  letter-spacing: var(--dfx-h2-letter-spacing, 0.04em);
+  color: var(--dfx-h2-color, var(--dfx-ink));
   border: 0 !important;
-  margin-top: 2.2rem;
-  margin-bottom: 0.85rem;
+  margin-top: calc(2.2rem * var(--dfx-heading-spacing-top, 1));
+  margin-bottom: calc(0.85rem * var(--dfx-heading-spacing-bottom, 1));
 }
 
 article h3 {
-  font-size: 1.06rem;
-  font-weight: 700;
-  line-height: 1.36;
-  color: var(--dfx-ink);
-  margin-top: 1.6rem;
-  margin-bottom: 0.65rem;
+  font-family: var(--dfx-h3-font, inherit);
+  font-size: var(--dfx-h3-size, calc(1.06rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h3-weight, 700);
+  line-height: var(--dfx-h3-line-height, 1.36);
+  text-transform: var(--dfx-h3-transform, none);
+  letter-spacing: var(--dfx-h3-letter-spacing, normal);
+  color: var(--dfx-h3-color, var(--dfx-ink));
+  margin-top: calc(1.6rem * var(--dfx-heading-spacing-top, 1));
+  margin-bottom: calc(0.65rem * var(--dfx-heading-spacing-bottom, 1));
 }
 
 article h4 {
-  font-size: 0.96rem;
-  font-weight: 700;
-  line-height: 1.38;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--dfx-ink-muted);
-  margin-top: 1.25rem;
-  margin-bottom: 0.5rem;
+  font-family: var(--dfx-h4-font, inherit);
+  font-size: var(--dfx-h4-size, calc(0.96rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h4-weight, 700);
+  line-height: var(--dfx-h4-line-height, 1.38);
+  text-transform: var(--dfx-h4-transform, uppercase);
+  letter-spacing: var(--dfx-h4-letter-spacing, 0.04em);
+  color: var(--dfx-h4-color, var(--dfx-ink-muted));
+  margin-top: calc(1.25rem * var(--dfx-heading-spacing-top, 1));
+  margin-bottom: calc(0.5rem * var(--dfx-heading-spacing-bottom, 1));
 }
 
-article h5,
+article h5 {
+  font-family: var(--dfx-h5-font, inherit);
+  font-size: var(--dfx-h5-size, calc(0.9rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h5-weight, 700);
+  line-height: var(--dfx-h5-line-height, 1.4);
+  text-transform: var(--dfx-h5-transform, none);
+  letter-spacing: var(--dfx-h5-letter-spacing, normal);
+  color: var(--dfx-h5-color, var(--dfx-ink));
+  margin-top: calc(1rem * var(--dfx-heading-spacing-top, 1));
+  margin-bottom: calc(0.45rem * var(--dfx-heading-spacing-bottom, 1));
+}
+
 article h6 {
-  font-size: 0.9rem;
-  font-weight: 700;
-  line-height: 1.4;
-  color: var(--dfx-ink);
-  margin-top: 1rem;
-  margin-bottom: 0.45rem;
+  font-family: var(--dfx-h6-font, inherit);
+  font-size: var(--dfx-h6-size, calc(0.9rem * var(--dfx-heading-size-scale, 1)));
+  font-weight: var(--dfx-h6-weight, 700);
+  line-height: var(--dfx-h6-line-height, 1.4);
+  text-transform: var(--dfx-h6-transform, none);
+  letter-spacing: var(--dfx-h6-letter-spacing, normal);
+  color: var(--dfx-h6-color, var(--dfx-ink));
+  margin-top: calc(1rem * var(--dfx-heading-spacing-top, 1));
+  margin-bottom: calc(0.45rem * var(--dfx-heading-spacing-bottom, 1));
 }
 
 article p,
@@ -1270,6 +1296,74 @@ article .alert.phasek4docfx-callout-custom a {
   font-weight: 700;
 }
 
+/* Callout outline style variants (_calloutOutlineStyle) */
+html[data-phasek4docfx-callout-outline="full"] article .alert {
+  border: 1px solid var(--dfx-pane-line) !important;
+}
+
+html[data-phasek4docfx-callout-outline="full"] article .alert.TIP {
+  border: 1px solid var(--dfx-accent) !important;
+}
+
+html[data-phasek4docfx-callout-outline="full"] article .alert.phasek4docfx-callout-custom {
+  border: 1px solid var(--phasek4docfx-callout-color) !important;
+}
+
+html[data-phasek4docfx-callout-outline="none"] article .alert,
+html[data-phasek4docfx-callout-outline="none"] article .alert.TIP,
+html[data-phasek4docfx-callout-outline="none"] article .alert.phasek4docfx-callout-custom {
+  border: 0 !important;
+  border-left: 0 !important;
+}
+
+html[data-phasek4docfx-callout-outline="solid"] article .alert,
+html[data-phasek4docfx-callout-outline="solid"] article .alert.TIP,
+html[data-phasek4docfx-callout-outline="solid"] article .alert.phasek4docfx-callout-custom {
+  border-left-style: solid !important;
+}
+
+html[data-phasek4docfx-callout-outline="dashed"] article .alert,
+html[data-phasek4docfx-callout-outline="dashed"] article .alert.TIP,
+html[data-phasek4docfx-callout-outline="dashed"] article .alert.phasek4docfx-callout-custom {
+  border-left-style: dashed !important;
+}
+
+html[data-phasek4docfx-callout-outline="dotted"] article .alert,
+html[data-phasek4docfx-callout-outline="dotted"] article .alert.TIP,
+html[data-phasek4docfx-callout-outline="dotted"] article .alert.phasek4docfx-callout-custom {
+  border-left-style: dotted !important;
+}
+
+/* Per-callout outline style overrides (_customCallouts[].outlineStyle) */
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="left"] {
+  border: 0 !important;
+  border-left: 2px solid var(--phasek4docfx-callout-color) !important;
+}
+
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="full"] {
+  border: 1px solid var(--phasek4docfx-callout-color) !important;
+}
+
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="none"] {
+  border: 0 !important;
+  border-left: 0 !important;
+}
+
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="solid"] {
+  border: 0 !important;
+  border-left: 2px solid var(--phasek4docfx-callout-color) !important;
+}
+
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="dashed"] {
+  border: 0 !important;
+  border-left: 2px dashed var(--phasek4docfx-callout-color) !important;
+}
+
+article .alert.phasek4docfx-callout-custom[data-phasek4docfx-callout-outline="dotted"] {
+  border: 0 !important;
+  border-left: 2px dotted var(--phasek4docfx-callout-color) !important;
+}
+
 /* ---------- Reworked API Layout: Namespaces Explorer ---------- */
 html[data-phasek4docfx-api-landing="true"] .toc-offcanvas,
 html[data-phasek4docfx-api-landing="true"] .affix,
@@ -1485,24 +1579,24 @@ html[data-phasek4docfx-api-landing="true"] main.container-xxl .content {
   }
 
   article h1 {
-    font-size: 1.38rem;
-    margin-bottom: 0.9rem;
+    font-size: var(--dfx-h1-size, calc(1.38rem * var(--dfx-heading-size-scale, 1)));
+    margin-bottom: calc(0.9rem * var(--dfx-heading-spacing-bottom, 1));
   }
 
   article h2 {
-    font-size: 1.1rem;
-    margin-top: 1.75rem;
-    margin-bottom: 0.7rem;
+    font-size: var(--dfx-h2-size, calc(1.1rem * var(--dfx-heading-size-scale, 1)));
+    margin-top: calc(1.75rem * var(--dfx-heading-spacing-top, 1));
+    margin-bottom: calc(0.7rem * var(--dfx-heading-spacing-bottom, 1));
   }
 
   article h3 {
-    font-size: 1.02rem;
-    margin-top: 1.35rem;
-    margin-bottom: 0.55rem;
+    font-size: var(--dfx-h3-size, calc(1.02rem * var(--dfx-heading-size-scale, 1)));
+    margin-top: calc(1.35rem * var(--dfx-heading-spacing-top, 1));
+    margin-bottom: calc(0.55rem * var(--dfx-heading-spacing-bottom, 1));
   }
 
   article h4 {
-    font-size: 0.94rem;
+    font-size: var(--dfx-h4-size, calc(0.94rem * var(--dfx-heading-size-scale, 1)));
   }
 
   article pre {

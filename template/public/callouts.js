@@ -6,6 +6,8 @@ const PREDEFINED_CALLOUTS = [
   { className: "CAUTION", key: "CAUTION", icon: "report" }
 ];
 
+const CALLOUT_OUTLINE_STYLES = new Set(["left", "full", "none", "solid", "dashed", "dotted"]);
+
 function buildMaterialSymbol(iconName) {
   const span = document.createElement("span");
   span.className = "material-symbols-sharp phasek4docfx-callout-icon";
@@ -42,10 +44,10 @@ function setCalloutHeading(box, headingText, iconName) {
 
 function applyCustomCalloutColors(box, colorInput) {
   const themeApi = window.__phasek4docfxTheme;
-  if (!themeApi) return;
+  if (!themeApi) return false;
 
   const parsed = themeApi.parseColor(colorInput);
-  if (!parsed) return;
+  if (!parsed) return false;
 
   const isDark = document.documentElement.getAttribute("data-bs-theme") === "dark";
   const oklch = themeApi.rgbToOklch(parsed.r, parsed.g, parsed.b);
@@ -69,27 +71,32 @@ function applyCustomCalloutColors(box, colorInput) {
   box.style.setProperty("--phasek4docfx-callout-fg", fg);
   box.style.setProperty("--phasek4docfx-callout-bg", bg);
   box.style.setProperty("--phasek4docfx-callout-border", border);
+  return true;
 }
 
 export function applyCallouts(root, config) {
   if (!root || !config) return;
   const headings = config.calloutHeadings || {};
+  const colors = config.calloutColors || {};
+  const styledBoxes = [];
 
   // 1. Predefined callouts (NOTE, TIP, IMPORTANT, WARNING, CAUTION)
   for (const def of PREDEFINED_CALLOUTS) {
     const boxes = root.querySelectorAll(`.${def.className}`);
+    const overrideHeading = headings[def.key] || null;
+    const overrideColor = colors[def.key] || null;
     for (const box of boxes) {
       box.classList.add("alert", "phasek4docfx-callout-enhanced");
-      const overrideHeading = headings[def.key] || null;
       setCalloutHeading(box, overrideHeading, def.icon);
+      if (overrideColor && applyCustomCalloutColors(box, overrideColor)) {
+        box.classList.add("phasek4docfx-callout-custom");
+        styledBoxes.push({ box, color: overrideColor });
+      }
     }
   }
 
   // 2. Custom callouts from globalMetadata._customCallouts
   const customCallouts = Array.isArray(config.customCallouts) ? config.customCallouts : [];
-  if (customCallouts.length === 0) return;
-
-  const styledBoxes = [];
   for (const item of customCallouts) {
     if (!item || !item.name) continue;
     const selector = `.${CSS.escape(item.name)}`;
@@ -98,6 +105,12 @@ export function applyCallouts(root, config) {
       box.classList.add("alert", "phasek4docfx-callout-enhanced", "phasek4docfx-callout-custom");
       setCalloutHeading(box, item.heading || item.name, item.icon || "info");
       applyCustomCalloutColors(box, item.color || "#610f7f");
+      if (typeof item.outlineStyle === "string") {
+        const outlineStyle = item.outlineStyle.trim().toLowerCase();
+        if (CALLOUT_OUTLINE_STYLES.has(outlineStyle)) {
+          box.setAttribute("data-phasek4docfx-callout-outline", outlineStyle);
+        }
+      }
       styledBoxes.push({ box, color: item.color || "#610f7f" });
     }
   }
