@@ -97,6 +97,23 @@ function normalizeFontSources(raw, rel) {
   return { links: links, fontFacesCss: fontFacesCss };
 }
 
+function normalizeNotFound(raw) {
+  if (!raw || typeof raw !== "object") {
+    return null;
+  }
+  var keys = ["title", "statusLabel", "badge", "code", "heading", "message", "homeLabel", "backLabel"];
+  var result = {};
+  var hasAny = false;
+  for (var i = 0; i < keys.length; i++) {
+    var k = keys[i];
+    if (raw[k] !== undefined && raw[k] !== null && String(raw[k]).trim() !== "") {
+      result[k] = String(raw[k]);
+      hasAny = true;
+    }
+  }
+  return hasAny ? result : null;
+}
+
 exports.applyCommon = function (model) {
   if (!model) return model;
 
@@ -129,7 +146,8 @@ exports.applyCommon = function (model) {
       WARNING: model._calloutWarningColor ? String(model._calloutWarningColor) : null,
       CAUTION: model._calloutCautionColor ? String(model._calloutCautionColor) : null
     },
-    customCallouts: normalizeCustomCallouts(model._customCallouts)
+    customCallouts: normalizeCustomCallouts(model._customCallouts),
+    notFound: normalizeNotFound(model._notFound)
   };
 
   model._phasek4docfxConfigJson = JSON.stringify(config).replace(/</g, "\\u003c");

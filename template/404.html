@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>404 — Page Not Found</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap">
+    <script>
+      (function () {
+        var theme = localStorage.getItem("theme") || "auto";
+        var resolved = theme === "auto"
+          ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : theme;
+        document.documentElement.setAttribute("data-bs-theme", resolved);
+
+        try {
+          var cachedCss = localStorage.getItem("phasek4docfx-accent-css");
+          if (cachedCss) {
+            var styleEl = document.createElement("style");
+            styleEl.id = "phasek4docfx-theme-vars";
+            styleEl.textContent = cachedCss;
+            document.head.appendChild(styleEl);
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --dfx-radius: 0px;
+        --dfx-font-mono: "JetBrains Mono", "Cascadia Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      :where([data-bs-theme="dark"]) {
+        --dfx-accent: #cba6f7;
+        --dfx-on-accent: #0c0c10;
+        --dfx-accent-hover: #ddc3fa;
+        --dfx-bg: #0c0c10;
+        --dfx-surface: #15151d;
+        --dfx-tile: #1f202b;
+        --dfx-tile-hover: #2c2d3b;
+        --dfx-pane-line: #5d617a;
+        --dfx-muted-line: #3e4154;
+        --dfx-ink: #f5f7ff;
+        --dfx-ink-body: #edf0fa;
+        --dfx-ink-muted: #a4aac4;
+      }
+
+      :where([data-bs-theme="light"]) {
+        --dfx-accent: #610f7f;
+        --dfx-on-accent: #ffffff;
+        --dfx-accent-hover: #4b0b63;
+        --dfx-bg: #ffffff;
+        --dfx-surface: #f1f3f7;
+        --dfx-tile: #e3e6ee;
+        --dfx-tile-hover: #d2d6e2;
+        --dfx-pane-line: #6c7185;
+        --dfx-muted-line: #a3a8b8;
+        --dfx-ink: #000000;
+        --dfx-ink-body: #0e1016;
+        --dfx-ink-muted: #4a4f63;
+      }
+
+      [data-bs-theme="dark"] .light-theme-only {
+        display: none !important;
+      }
+
+      [data-bs-theme="light"] .dark-theme-only {
+        display: none !important;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background-color: var(--dfx-bg);
+        color: var(--dfx-ink-body);
+        font-family: var(--dfx-font-mono);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Top navbar matching .phasek4docfx-header */
+      .phasek4docfx-header {
+        position: sticky;
+        top: 0;
+        z-index: 1030;
+        background-color: var(--dfx-accent);
+        color: var(--dfx-on-accent);
+        min-height: 2.4rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .tui-navbar {
+        width: 100%;
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 0.2rem 0.75rem;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+      }
+
+      .tui-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        color: var(--dfx-on-accent);
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 0.92rem;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+
+      .tui-brand:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .phasek4docfx-brand-mark,
+      .tui-brand img {
+        height: 1.25rem;
+        width: auto;
+        display: block;
+      }
+
+      .tui-nav-toggle {
+        display: none;
+        margin-left: auto;
+        background: transparent;
+        color: var(--dfx-on-accent);
+        border: 1px solid currentColor;
+        border-radius: var(--dfx-radius);
+        font-family: inherit;
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 0.15rem 0.5rem;
+        cursor: pointer;
+      }
+
+      .tui-nav-panel {
+        display: flex;
+        align-items: center;
+        flex: 1 1 auto;
+        gap: 0.75rem;
+      }
+
+      .tui-nav-links {
+        display: flex;
+        align-items: center;
+        gap: 0.15rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .tui-nav-links a {
+        display: inline-block;
+        padding: 0.2rem 0.55rem;
+        color: var(--dfx-on-accent);
+        text-decoration: none;
+        font-size: 0.86rem;
+        font-weight: 600;
+      }
+
+      .tui-nav-links a:hover {
+        background-color: var(--dfx-on-accent);
+        color: var(--dfx-accent);
+      }
+
+      .tui-nav-actions {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .tui-theme-btn {
+        background: transparent;
+        color: var(--dfx-on-accent);
+        border: 1px solid currentColor;
+        border-radius: var(--dfx-radius);
+        font-family: inherit;
+        font-size: 0.76rem;
+        font-weight: 700;
+        padding: 0.15rem 0.55rem;
+        cursor: pointer;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      .tui-theme-btn:hover {
+        background-color: var(--dfx-on-accent);
+        color: var(--dfx-accent);
+      }
+
+      /* Main centered panel */
+      .tui-main {
+        flex: 1 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+      }
+
+      .tui-panel {
+        width: 100%;
+        max-width: 620px;
+        border: 1px solid var(--dfx-pane-line);
+        background-color: var(--dfx-surface);
+      }
+
+      .tui-panel-titlebar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.45rem 0.85rem;
+        border-bottom: 1px solid var(--dfx-pane-line);
+        background-color: var(--dfx-tile);
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--dfx-ink);
+      }
+
+      .tui-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.08rem 0.4rem;
+        background-color: var(--dfx-accent);
+        color: var(--dfx-on-accent);
+        font-size: 0.72rem;
+        font-weight: 700;
+      }
+
+      .tui-badge::before {
+        content: "[";
+        margin-right: 0.12rem;
+        opacity: 0.75;
+      }
+
+      .tui-badge::after {
+        content: "]";
+        margin-left: 0.12rem;
+        opacity: 0.75;
+      }
+
+      .tui-panel-body {
+        padding: 2rem 1.75rem 1.75rem;
+      }
+
+      .tui-code {
+        margin: 0 0 0.5rem;
+        font-size: clamp(3.5rem, 12vw, 5.5rem);
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -0.02em;
+        color: var(--dfx-accent);
+      }
+
+      .tui-heading {
+        margin: 0 0 0.75rem;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--dfx-ink);
+      }
+
+      .tui-message {
+        margin: 0 0 1.25rem;
+        color: var(--dfx-ink-muted);
+      }
+
+      .tui-path-box {
+        margin: 0 0 1.75rem;
+        padding: 0.65rem 0.85rem;
+        border: 1px solid var(--dfx-muted-line);
+        background-color: var(--dfx-bg);
+        color: var(--dfx-ink);
+        font-size: 0.86rem;
+        word-break: break-all;
+        display: flex;
+        gap: 0.5rem;
+      }
+
+      .tui-prompt {
+        color: var(--dfx-accent);
+        font-weight: 700;
+        user-select: none;
+        flex-shrink: 0;
+      }
+
+      .tui-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .tui-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--dfx-pane-line);
+        border-radius: var(--dfx-radius);
+        font-family: inherit;
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+      }
+
+      .tui-btn-primary {
+        background-color: var(--dfx-accent);
+        color: var(--dfx-on-accent);
+        border-color: var(--dfx-accent);
+      }
+
+      .tui-btn-primary:hover {
+        background-color: var(--dfx-accent-hover);
+        border-color: var(--dfx-accent-hover);
+        color: var(--dfx-on-accent);
+      }
+
+      .tui-btn-secondary {
+        background-color: var(--dfx-tile);
+        color: var(--dfx-ink);
+        border-color: var(--dfx-pane-line);
+      }
+
+      .tui-btn-secondary:hover {
+        background-color: var(--dfx-tile-hover);
+        color: var(--dfx-ink);
+      }
+
+      /* Bottom footer matching .phasek4docfx-footer */
+      .phasek4docfx-footer {
+        background-color: var(--dfx-accent);
+        color: var(--dfx-on-accent);
+        padding: 0.24rem 0;
+        font-size: 0.82rem;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+
+      .tui-footer-inner {
+        width: 100%;
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 0 0.75rem;
+      }
+
+      .phasek4docfx-footer a {
+        color: var(--dfx-on-accent);
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      @media (max-width: 767.98px) {
+        .tui-nav-toggle {
+          display: inline-flex;
+          align-items: center;
+        }
+
+        .tui-nav-panel {
+          display: none;
+          width: 100%;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 0.35rem 0 0.2rem;
+          gap: 0.45rem;
+        }
+
+        .tui-nav-panel.is-open {
+          display: flex;
+        }
+
+        .tui-nav-links {
+          flex-direction: column;
+          align-items: flex-start;
+          width: 100%;
+        }
+
+        .tui-nav-links a {
+          width: 100%;
+          padding-left: 0;
+        }
+
+        .tui-nav-actions {
+          margin-left: 0;
+        }
+      }
+
+      @media (max-width: 575.98px) {
+        .tui-panel-body {
+          padding: 1.5rem 1.25rem;
+        }
+
+        .tui-btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="phasek4docfx-header">
+      <nav class="tui-navbar" role="navigation" aria-label="Main navigation">
+        <a class="tui-brand" id="site-brand" href="/">
+          <span id="site-brand-name">Docs</span>
+        </a>
+        <button class="tui-nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Toggle navigation">
+          Menu
+        </button>
+        <div class="tui-nav-panel" id="nav-panel">
+          <ul class="tui-nav-links" id="nav-links"></ul>
+          <div class="tui-nav-actions">
+            <button class="tui-theme-btn" type="button" id="theme-toggle" aria-label="Toggle color theme">Theme</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="tui-main">
+      <section class="tui-panel" aria-labelledby="error-heading">
+        <div class="tui-panel-titlebar">
+          <span id="error-status-label">Status</span>
+          <span class="tui-badge" id="error-badge">HTTP 404</span>
+        </div>
+        <div class="tui-panel-body">
+          <p class="tui-code" id="error-code" aria-hidden="true">404</p>
+          <h1 class="tui-heading" id="error-heading">Page not found</h1>
+          <p class="tui-message" id="error-message">
+            The requested documentation page could not be located. It may have been moved, renamed, or deleted.
+          </p>
+          <div class="tui-path-box" role="status">
+            <span class="tui-prompt" aria-hidden="true">&gt;</span>
+            <span id="requested-path">/</span>
+          </div>
+          <div class="tui-actions">
+            <a class="tui-btn tui-btn-primary" id="go-home" href="/">Go Home</a>
+            <button class="tui-btn tui-btn-secondary" type="button" id="go-back">Go Back</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="phasek4docfx-footer">
+      <div class="tui-footer-inner" id="site-footer">
+        <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        // Default 404 copy. Override these in docfx.json under globalMetadata._notFound,
+        // or edit these values directly if customizing template/404.html.
+        var DEFAULT_404_TEXT = {
+          title: "404 — Page Not Found",
+          statusLabel: "Status",
+          badge: "HTTP 404",
+          code: "404",
+          heading: "Page not found",
+          message: "The requested documentation page could not be located. It may have been moved, renamed, or deleted.",
+          homeLabel: "Go Home",
+          backLabel: "Go Back"
+        };
+
+        var SHELL_CACHE_KEY = "phasek4docfx-404-shell";
+
+        function setText(id, value) {
+          var el = document.getElementById(id);
+          if (el && value !== undefined && value !== null) {
+            el.textContent = String(value);
+          }
+        }
+
+        function applyNotFoundText(overrides, appName) {
+          var merged = {};
+          var key;
+          for (key in DEFAULT_404_TEXT) {
+            if (Object.prototype.hasOwnProperty.call(DEFAULT_404_TEXT, key)) {
+              merged[key] = (overrides && overrides[key]) ? overrides[key] : DEFAULT_404_TEXT[key];
+            }
+          }
+          document.title = appName ? merged.title + " | " + appName : merged.title;
+          setText("error-status-label", merged.statusLabel);
+          setText("error-badge", merged.badge);
+          setText("error-code", merged.code);
+          setText("error-heading", merged.heading);
+          setText("error-message", merged.message);
+          setText("go-home", merged.homeLabel);
+          setText("go-back", merged.backLabel);
+        }
+
+        function toRootRelative(href) {
+          if (!href) return "/";
+          var s = String(href).trim();
+          if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|\/|#)/i.test(s)) return s;
+          return "/" + s.replace(/^\.?\//, "");
+        }
+
+        function renderNavLinks(items) {
+          var ul = document.getElementById("nav-links");
+          if (!ul || !Array.isArray(items)) return;
+          ul.innerHTML = "";
+          for (var i = 0; i < items.length; i++) {
+            var item = items[i];
+            if (!item || !item.name) continue;
+            var li = document.createElement("li");
+            var a = document.createElement("a");
+            a.textContent = item.name;
+            a.href = toRootRelative(item.href || item.topicHref || "/");
+            li.appendChild(a);
+            ul.appendChild(li);
+          }
+        }
+
+        function applyShell(shell) {
+          if (!shell) return;
+          var brandEl = document.getElementById("site-brand");
+          if (brandEl && shell.brandHtml) {
+            brandEl.innerHTML = shell.brandHtml;
+            brandEl.href = shell.brandHref || "/";
+          }
+          var footerEl = document.getElementById("site-footer");
+          if (footerEl && shell.footerHtml) {
+            footerEl.innerHTML = shell.footerHtml;
+          }
+          if (shell.navItems) {
+            renderNavLinks(shell.navItems);
+          }
+          applyNotFoundText(shell.notFound, shell.appName);
+        }
+
+        function readCachedShell() {
+          try {
+            var raw = localStorage.getItem(SHELL_CACHE_KEY);
+            return raw ? JSON.parse(raw) : null;
+          } catch (_) {
+            return null;
+          }
+        }
+
+        function saveCachedShell(shell) {
+          try {
+            localStorage.setItem(SHELL_CACHE_KEY, JSON.stringify(shell));
+          } catch (_) {}
+        }
+
+        function normalizeBrandFromDoc(doc) {
+          var srcBrand = doc.querySelector(".phasek4docfx-header .navbar-brand");
+          if (!srcBrand) return { brandHtml: "", brandHref: "/", appName: "" };
+          var clone = srcBrand.cloneNode(true);
+          var imgs = clone.querySelectorAll("img[src]");
+          for (var i = 0; i < imgs.length; i++) {
+            imgs[i].setAttribute("src", toRootRelative(imgs[i].getAttribute("src")));
+          }
+          var nameEl = clone.querySelector(".phasek4docfx-brand-name");
+          return {
+            brandHtml: clone.innerHTML,
+            brandHref: toRootRelative(clone.getAttribute("href") || "/"),
+            appName: nameEl ? nameEl.textContent.trim() : ""
+          };
+        }
+
+        function loadSiteShellAndTheme() {
+          if (typeof fetch !== "function") return;
+          var shell = readCachedShell() || {};
+
+          fetch("/index.html", { credentials: "same-origin" })
+            .then(function (res) {
+              return res.ok ? res.text() : null;
+            })
+            .then(function (html) {
+              if (!html || typeof DOMParser !== "function") return;
+              var doc = new DOMParser().parseFromString(html, "text/html");
+
+              var brand = normalizeBrandFromDoc(doc);
+              if (brand.brandHtml) {
+                shell.brandHtml = brand.brandHtml;
+                shell.brandHref = brand.brandHref;
+                shell.appName = brand.appName;
+              }
+
+              var srcFooter = doc.querySelector(".phasek4docfx-footer .flex-fill");
+              if (srcFooter) {
+                shell.footerHtml = srcFooter.innerHTML;
+              }
+
+              var cfgEl = doc.getElementById("phasek4docfx-config");
+              if (cfgEl) {
+                try {
+                  var cfg = JSON.parse(cfgEl.textContent || "{}");
+                  shell.notFound = cfg.notFound || null;
+                } catch (_) {}
+
+                if (!document.getElementById("phasek4docfx-theme-vars")) {
+                  var existingCfg = document.getElementById("phasek4docfx-config");
+                  if (!existingCfg) {
+                    existingCfg = document.createElement("script");
+                    existingCfg.id = "phasek4docfx-config";
+                    existingCfg.type = "application/json";
+                    document.head.appendChild(existingCfg);
+                  }
+                  existingCfg.textContent = cfgEl.textContent;
+
+                  var themeScript = document.createElement("script");
+                  themeScript.src = "/public/md3-theme.js";
+                  document.head.appendChild(themeScript);
+                }
+              }
+
+              saveCachedShell(shell);
+              applyShell(shell);
+            })
+            .catch(function () {});
+
+          fetch("/toc.json", { credentials: "same-origin" })
+            .then(function (res) {
+              return res.ok ? res.json() : null;
+            })
+            .then(function (toc) {
+              if (!toc || !Array.isArray(toc.items)) return;
+              shell.navItems = toc.items.map(function (item) {
+                return {
+                  name: item.name,
+                  href: item.href || item.topicHref || "/"
+                };
+              });
+              saveCachedShell(shell);
+              renderNavLinks(shell.navItems);
+            })
+            .catch(function () {});
+        }
+
+        // Requested path display
+        var pathEl = document.getElementById("requested-path");
+        if (pathEl && window.location && window.location.pathname) {
+          pathEl.textContent = window.location.pathname + window.location.search;
+        }
+
+        // Back button
+        var backBtn = document.getElementById("go-back");
+        if (backBtn) {
+          backBtn.addEventListener("click", function () {
+            if (window.history.length > 1) {
+              window.history.back();
+            } else {
+              window.location.href = "/";
+            }
+          });
+        }
+
+        // Mobile nav toggle
+        var navToggle = document.getElementById("nav-toggle");
+        var navPanel = document.getElementById("nav-panel");
+        if (navToggle && navPanel) {
+          navToggle.addEventListener("click", function () {
+            var isOpen = navPanel.classList.toggle("is-open");
+            navToggle.setAttribute("aria-expanded", String(isOpen));
+          });
+        }
+
+        // Theme toggle
+        var toggleBtn = document.getElementById("theme-toggle");
+        function updateToggleLabel(theme) {
+          if (toggleBtn) {
+            toggleBtn.textContent = theme === "dark" ? "Light" : "Dark";
+          }
+        }
+        updateToggleLabel(document.documentElement.getAttribute("data-bs-theme") || "dark");
+        if (toggleBtn) {
+          toggleBtn.addEventListener("click", function () {
+            var next = document.documentElement.getAttribute("data-bs-theme") === "dark" ? "light" : "dark";
+            document.documentElement.setAttribute("data-bs-theme", next);
+            localStorage.setItem("theme", next);
+            updateToggleLabel(next);
+          });
+        }
+
+        // Apply cached shell immediately, then refresh from /index.html and /toc.json
+        var cachedShell = readCachedShell();
+        if (cachedShell) {
+          applyShell(cachedShell);
+        } else {
+          applyNotFoundText(null, "");
+        }
+        loadSiteShellAndTheme();
+      })();
+    </script>
+  </body>
+</html>

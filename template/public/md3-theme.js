@@ -474,6 +474,10 @@
     }
     styleEl.textContent = css;
 
+    try {
+      localStorage.setItem("phasek4docfx-accent-css", css);
+    } catch (_) {}
+
     if (config.calloutOutlineStyle && typeof config.calloutOutlineStyle === "string") {
       var outlineStyle = config.calloutOutlineStyle.trim().toLowerCase();
       if (CALLOUT_OUTLINE_STYLES[outlineStyle]) {

@@ -9,6 +9,7 @@ A Terminal UI (TUI) styled DocFX template layered over `modern`, featuring dynam
 - **Typography & Headings** ([spec](specs/typography.md)): Customize `_contentFont`, load external/local `_fontSources`, adjust `_headingSpacing`, and configure heading sizes, capitalization, and colors with `_headings`.
 - **Responsive Images & Sizing** ([spec](specs/responsive-images.md)): Use `?[alt](light-url)(dark-url)`, `.light-theme-only`/`.dark-theme-only`, and `{width=... height=...}`.
 - **Reworked API Layout** ([spec](specs/reworked-api-layout.md)): Set `_reworkedApiLayout: true` for a full-width Namespaces Explorer with member-count badges, background-loaded descriptions, and a flattened active-namespace sidebar TOC.
+- **Custom 404 Page** ([spec](specs/custom-404.md)): Automatically emits a TUI-styled `404.html` using your `_accentColor`, navbar, and footer, with customizable copy via `_notFound`.
 
 ## Install / Update Template
 
